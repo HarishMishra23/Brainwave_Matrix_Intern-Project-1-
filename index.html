@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <div class="logo"> SHOPSY </div>
+        <input type="text" id="searchBar" placeholder="Search for products...">
+        <div class="header-icons">
+            <span id="wishlistCount">❤️ 0</span>
+            <span id="cartCount">🛒 0</span>
+            <span id="24*7"></span>
+            <button id="loginBtn">Login</button>
+        </div>
+    </header>
+
+    <!-- PRODUCT LIST -->
+    <section class="products" id="productList">
+        <!-- Products will be loaded here by JS -->
+    </section>
+
+    <!-- LOGIN POPUP -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span id="closeModal">&times;</span>
+            <h2>Login</h2>
+            <input type="text" placeholder="Username">
+            <input type="password" placeholder="Password">
+            <button>Submit</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
